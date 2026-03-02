@@ -1,0 +1,94 @@
+{
+  "companies": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "logoUrl": "https://logo.clearbit.com/openai.com",
+      "description": "人工智能研究实验室，以开发GPT系列模型和ChatGPT而闻名",
+      "founded": "2015-12-11",
+      "headquarters": "旧金山，美国",
+      "category": "AI研究"
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "logoUrl": "https://logo.clearbit.com/google.com",
+      "description": "科技巨头，在AI研究和产品化方面投入巨大，开发了Gemini系列模型",
+      "founded": "1998-09-04",
+      "headquarters": "山景城，美国",
+      "category": "科技巨头"
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "logoUrl": "https://logo.clearbit.com/microsoft.com",
+      "description": "软件巨头，投资OpenAI并将AI深度集成到产品中，推出Copilot助手",
+      "founded": "1975-04-04",
+      "headquarters": "雷德蒙德，美国",
+      "category": "科技巨头"
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "logoUrl": "https://logo.clearbit.com/anthropic.com",
+      "description": "专注于AI安全的公司，开发了Claude系列模型，强调 Constitutional AI",
+      "founded": "2021-01-01",
+      "headquarters": "旧金山，美国",
+      "category": "AI研究"
+    },
+    {
+      "id": "meta",
+      "name": "Meta",
+      "logoUrl": "https://logo.clearbit.com/meta.com",
+      "description": "社交媒体巨头，大力投入AI研究，开源了Llama系列模型",
+      "founded": "2004-02-04",
+      "headquarters": "门洛帕克，美国",
+      "category": "科技巨头"
+    },
+    {
+      "id": "baidu",
+      "name": "百度",
+      "logoUrl": "https://logo.clearbit.com/baidu.com",
+      "description": "中国领先的AI公司，开发了文心一言大模型，在搜索和自动驾驶领域布局",
+      "founded": "2000-01-01",
+      "headquarters": "北京，中国",
+      "category": "国内巨头"
+    },
+    {
+      "id": "alibaba",
+      "name": "阿里巴巴",
+      "logoUrl": "https://logo.clearbit.com/alibaba.com",
+      "description": "中国电商巨头，推出通义千问大模型，聚焦电商和云计算AI应用",
+      "founded": "1999-04-04",
+      "headquarters": "杭州，中国",
+      "category": "国内巨头"
+    },
+    {
+      "id": "tencent",
+      "name": "腾讯",
+      "logoUrl": "https://logo.clearbit.com/tencent.com",
+      "description": "中国互联网巨头，推出混元大模型，在游戏和社交领域应用AI",
+      "founded": "1998-11-11",
+      "headquarters": "深圳，中国",
+      "category": "国内巨头"
+    },
+    {
+      "id": "huawei",
+      "name": "华为",
+      "logoUrl": "https://logo.clearbit.com/huawei.com",
+      "description": "中国通信和科技公司，推出盘古大模型，聚焦行业AI解决方案",
+      "founded": "1987-09-15",
+      "headquarters": "深圳，中国",
+      "category": "国内巨头"
+    },
+    {
+      "id": "nvidia",
+      "name": "英伟达",
+      "logoUrl": "https://logo.clearbit.com/nvidia.com",
+      "description": "AI芯片领导者，GPU技术推动AI发展，提供完整的AI计算平台",
+      "founded": "1993-04-05",
+      "headquarters": "圣克拉拉，美国",
+      "category": "AI硬件"
+    }
+  ]
+}

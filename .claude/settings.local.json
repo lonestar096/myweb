@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --version)",
+      "Bash(npm create vite@latest . -- --template react)",
+      "Bash(npm create vite@latest . --template react --yes)",
+      "Bash(CI=true npm create vite@latest . -- --template react)",
+      "Bash(npm init vite@latest . -- --template react)",
+      "Bash(yarn --version)",
+      "Bash(npm create vite@latest ai-daily-app -- --template react)",
+      "Bash(npm install -D tailwindcss postcss autoprefixer)",
+      "Bash(npx tailwindcss init -p)",
+      "Bash(npm install lucide-react date-fns clsx)",
+      "Bash(npm install react-router-dom)",
+      "Bash(npm run build)",
+      "Bash(npm install -D @tailwindcss/postcss)"
+    ]
+  }
+}

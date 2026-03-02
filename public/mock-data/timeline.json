@@ -1,0 +1,184 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "companyId": "openai",
+      "title": "GPT-4发布",
+      "description": "OpenAI发布GPT-4，支持多模态输入，在专业和学术基准上表现接近人类水平",
+      "date": "2023-03-14",
+      "type": "product",
+      "significance": "high",
+      "links": [
+        {
+          "title": "技术报告",
+          "url": "https://openai.com/research/gpt-4"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "companyId": "openai",
+      "title": "ChatGPT发布",
+      "description": "OpenAI发布ChatGPT，引发全球AI聊天机器人热潮",
+      "date": "2022-11-30",
+      "type": "product",
+      "significance": "high",
+      "links": [
+        {
+          "title": "发布博客",
+          "url": "https://openai.com/blog/chatgpt"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "companyId": "openai",
+      "title": "GPT-5技术报告",
+      "description": "OpenAI发布GPT-5技术报告，推理能力和多模态理解大幅提升",
+      "date": "2026-03-01",
+      "type": "product",
+      "significance": "high",
+      "links": [
+        {
+          "title": "技术报告",
+          "url": "https://openai.com/blog/gpt-5"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "companyId": "google",
+      "title": "Gemini发布",
+      "description": "Google发布Gemini多模态模型，在多个基准测试中超越GPT-4",
+      "date": "2023-12-06",
+      "type": "product",
+      "significance": "high",
+      "links": [
+        {
+          "title": "官方博客",
+          "url": "https://blog.google/technology/ai/google-gemini-ai"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "companyId": "google",
+      "title": "Gemini 2.0发布",
+      "description": "Google推出Gemini 2.0，支持百万token上下文",
+      "date": "2026-03-01",
+      "type": "product",
+      "significance": "medium",
+      "links": [
+        {
+          "title": "TechCrunch报道",
+          "url": "https://techcrunch.com/2026/03/01/google-gemini-2-0"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "companyId": "baidu",
+      "title": "文心一言发布",
+      "description": "百度发布文心一言大模型，成为中国首个对标ChatGPT的产品",
+      "date": "2023-03-16",
+      "type": "product",
+      "significance": "high",
+      "links": [
+        {
+          "title": "官方发布",
+          "url": "https://yiyan.baidu.com"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "companyId": "baidu",
+      "title": "文心一言4.0上线",
+      "description": "百度文心一言4.0正式发布，中文理解能力业界领先",
+      "date": "2026-02-28",
+      "type": "product",
+      "significance": "medium",
+      "links": [
+        {
+          "title": "量子位报道",
+          "url": "https://www.qbitai.com/2026/03/01/baidu-ernie"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "companyId": "microsoft",
+      "title": "投资OpenAI",
+      "description": "微软向OpenAI投资100亿美元，深化合作伙伴关系",
+      "date": "2023-01-23",
+      "type": "investment",
+      "significance": "high",
+      "links": [
+        {
+          "title": "微软公告",
+          "url": "https://blogs.microsoft.com/blog/2023/01/23/microsoftandopenai"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "companyId": "microsoft",
+      "title": "Copilot全面集成Office",
+      "description": "微软宣布Copilot AI助手全面集成Office 365",
+      "date": "2026-02-27",
+      "type": "product",
+      "significance": "medium",
+      "links": [
+        {
+          "title": "微软博客",
+          "url": "https://blogs.microsoft.com/ai/copilot-office"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "companyId": "anthropic",
+      "title": "Claude 3.5发布",
+      "description": "Anthropic发布Claude 3.5模型，强调AI安全性",
+      "date": "2026-02-27",
+      "type": "product",
+      "significance": "medium",
+      "links": [
+        {
+          "title": "Anthropic博客",
+          "url": "https://www.anthropic.com/news/claude-3-5"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "companyId": "meta",
+      "title": "Llama 3开源",
+      "description": "Meta开源Llama 3 70B模型，性能接近GPT-4",
+      "date": "2026-02-28",
+      "type": "product",
+      "significance": "medium",
+      "links": [
+        {
+          "title": "Meta AI博客",
+          "url": "https://ai.meta.com/blog/llama3-70b"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "companyId": "nvidia",
+      "title": "B200芯片发布",
+      "description": "英伟达发布新一代AI芯片B200，性能提升30%",
+      "date": "2026-03-01",
+      "type": "product",
+      "significance": "high",
+      "links": [
+        {
+          "title": "机器之心报道",
+          "url": "https://www.jiqizhixin.com/articles/2026-03-01"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "title": "OpenAI发布GPT-5技术报告，推理能力大幅提升",
+      "summary": "OpenAI今日发布了新一代语言模型GPT-5的技术报告，在推理能力和多模态理解方面有显著提升，特别是在数学和代码生成任务上表现优异。",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/blog/gpt-5",
+      "publishedAt": "2026-03-01T10:00:00Z",
+      "category": "大模型",
+      "tags": ["OpenAI", "GPT-5", "语言模型", "AI研究"],
+      "author": "OpenAI Research",
+      "imageUrl": "/images/news/openai-gpt5.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Google Gemini 2.0发布，支持百万token上下文",
+      "summary": "Google推出Gemini 2.0，支持高达1M token的上下文长度，在多语言理解和代码生成方面表现突出，正式开放API接口。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/03/01/google-gemini-2-0",
+      "publishedAt": "2026-03-01T14:30:00Z",
+      "category": "大模型",
+      "tags": ["Google", "Gemini", "多模态", "AI"],
+      "author": "John Doe",
+      "imageUrl": "/images/news/google-gemini.jpg"
+    },
+    {
+      "id": "3",
+      "title": "英伟达发布新一代AI芯片B200，性能提升30%",
+      "summary": "英伟达在GTC大会上发布B200 AI芯片，采用全新架构，训练性能提升30%，能耗降低25%，预计下半年量产。",
+      "source": "机器之心",
+      "url": "https://www.jiqizhixin.com/articles/2026-03-01",
+      "publishedAt": "2026-03-01T09:15:00Z",
+      "category": "AI芯片",
+      "tags": ["英伟达", "AI芯片", "硬件", "GTC"],
+      "author": "机器之心",
+      "imageUrl": "/images/news/nvidia-b200.jpg"
+    },
+    {
+      "id": "4",
+      "title": "百度文心一言4.0上线，中文理解能力业界领先",
+      "summary": "百度文心一言4.0正式发布，在中文理解和创作能力上达到业界领先水平，同时推出企业级API服务。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/03/01/baidu-ernie",
+      "publishedAt": "2026-02-28T16:45:00Z",
+      "category": "大模型",
+      "tags": ["百度", "文心一言", "中文AI", "国内动态"],
+      "author": "量子位",
+      "imageUrl": "/images/news/baidu-ernie.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Meta开源Llama 3 70B，性能接近GPT-4",
+      "summary": "Meta开源Llama 3 70B模型，在多项基准测试中性能接近GPT-4，支持商用，引发开源社区热烈反响。",
+      "source": "Meta AI",
+      "url": "https://ai.meta.com/blog/llama3-70b",
+      "publishedAt": "2026-02-28T11:20:00Z",
+      "category": "大模型",
+      "tags": ["Meta", "Llama", "开源", "大模型"],
+      "author": "Meta AI Team",
+      "imageUrl": "/images/news/meta-llama3.jpg"
+    },
+    {
+      "id": "6",
+      "title": "微软Copilot全面集成Office 365，提升办公效率",
+      "summary": "微软宣布Copilot AI助手全面集成Office 365，支持Word、Excel、PPT智能写作和分析，大幅提升办公效率。",
+      "source": "Microsoft Blog",
+      "url": "https://blogs.microsoft.com/ai/copilot-office",
+      "publishedAt": "2026-02-27T13:10:00Z",
+      "category": "AI应用",
+      "tags": ["微软", "Copilot", "Office", "生产力"],
+      "author": "Satya Nadella",
+      "imageUrl": "/images/news/microsoft-copilot.jpg"
+    },
+    {
+      "id": "7",
+      "title": "Anthropic发布Claude 3.5，强调AI安全性",
+      "summary": "Anthropic发布Claude 3.5模型，在保持高性能的同时，强化了AI安全性和对齐研究，推出宪法AI新框架。",
+      "source": "Anthropic Blog",
+      "url": "https://www.anthropic.com/news/claude-3-5",
+      "publishedAt": "2026-02-27T10:30:00Z",
+      "category": "大模型",
+      "tags": ["Anthropic", "Claude", "AI安全", "对齐"],
+      "author": "Anthropic Research",
+      "imageUrl": "/images/news/anthropic-claude.jpg"
+    },
+    {
+      "id": "8",
+      "title": "苹果公布AI研究进展，聚焦设备端智能",
+      "summary": "苹果在AI研究日上展示了设备端AI的最新进展，包括语音助手增强和图像生成优化，预计将在iOS 20中集成。",
+      "source": "Apple Newsroom",
+      "url": "https://www.apple.com/newsroom/2026/02/ai-research",
+      "publishedAt": "2026-02-26T15:45:00Z",
+      "category": "AI应用",
+      "tags": ["苹果", "设备端AI", "移动AI", "iOS"],
+      "author": "Apple AI Team",
+      "imageUrl": "/images/news/apple-ai.jpg"
+    },
+    {
+      "id": "9",
+      "title": "特斯拉推出Optimus Gen 2，人形机器人更灵活",
+      "summary": "特斯拉发布第二代Optimus人形机器人，行走速度和手部灵活性大幅提升，计划在工厂进行试点应用。",
+      "summary": "特斯拉发布第二代Optimus人形机器人，行走速度和手部灵活性大幅提升，计划在工厂进行试点应用。",
+      "source": "Tesla AI",
+      "url": "https://www.tesla.com/blog/optimus-gen2",
+      "publishedAt": "2026-02-26T09:00:00Z",
+      "category": "机器人",
+      "tags": ["特斯拉", "机器人", "Optimus", "AI硬件"],
+      "author": "Elon Musk",
+      "imageUrl": "/images/news/tesla-optimus.jpg"
+    },
+    {
+      "id": "10",
+      "title": "深度求索发布DeepSeek-V3，代码生成能力突出",
+      "summary": "深度求索公司发布DeepSeek-V3模型，在代码生成和数学推理方面表现优异，开源版本即将发布。",
+      "source": "机器之心",
+      "url": "https://www.jiqizhixin.com/articles/2026-02-25",
+      "publishedAt": "2026-02-25T14:20:00Z",
+      "category": "大模型",
+      "tags": ["深度求索", "DeepSeek", "开源", "代码生成"],
+      "author": "机器之心",
+      "imageUrl": "/images/news/deepseek-v3.jpg"
+    },
+    {
+      "id": "11",
+      "title": "华为发布盘古大模型3.0，聚焦行业AI",
+      "summary": "华为发布盘古大模型3.0，重点优化行业AI应用，在气象预测、药物研发等领域取得突破性进展。",
+      "source": "华为官方",
+      "url": "https://www.huawei.com/cn/press-events/news/pangu-3",
+      "publishedAt": "2026-02-25T11:10:00Z",
+      "category": "大模型",
+      "tags": ["华为", "盘古", "行业AI", "国内动态"],
+      "author": "华为云",
+      "imageUrl": "/images/news/huawei-pangu.jpg"
+    },
+    {
+      "id": "12",
+      "title": "斯坦福发布AI指数报告2026，中国AI论文数量第一",
+      "summary": "斯坦福大学发布2026年AI指数报告，显示中国在AI论文发表数量上继续保持领先，但在高质量研究上仍有差距。",
+      "source": "Stanford HAI",
+      "url": "https://hai.stanford.edu/ai-index-2026",
+      "publishedAt": "2026-02-24T16:00:00Z",
+      "category": "AI研究",
+      "tags": ["斯坦福", "AI报告", "研究趋势", "数据分析"],
+      "author": "Stanford Researchers",
+      "imageUrl": "/images/news/stanford-ai-index.jpg"
+    }
+  ],
+  "total": 12,
+  "page": 1,
+  "pageSize": 12
+}
